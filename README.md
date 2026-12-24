@@ -1,47 +1,26 @@
-# Mizu Fetch
+# mizu-fetch
 
-A stylish, responsive system fetch tool written in Rust, featuring a Nintendo DS-inspired dual-screen layout and live hardware monitoring.
+A system fetch for your terminal with two screens, like a Nintendo DS. It stays open and updates CPU, memory and swap as you watch.
 
-![Mizu Fetch Demo](https://via.placeholder.com/800x400.png?text=Mizu+Fetch+Preview)
+- **Two screens** that fold into a compact layout in a small terminal
+- **Live readings** instead of a single snapshot
+- **Your colours,** set in a TOML file
 
-## ✨ Features
+## Install
 
-*   **Dual-Screen Layout**: Unique design inspired by the Nintendo DS interface.
-*   **Live Monitoring**: Real-time CPU, RAM, Swap usage visualization.
-*   **Responsive UI**: Automatically adapts layout for small terminals (Compact Mode).
-*   **Customizable Theme**: Full RGB support via `config.toml`.
-*   **Fast**: Built with Rust and Ratatui for high performance.
-
-## 🚀 Installation
-
-### From Source
+With Rust 1.85 or newer:
 
 ```bash
-git clone https://github.com/thuanc177/mizu-fetch.git
+git clone https://github.com/AtelierMizumi/mizu-fetch.git
 cd mizu-fetch
 cargo install --path .
 ```
 
-## 🎮 Usage
+Run `mizu`, and press `q` to quit.
 
-Simply run `mizu` in your terminal:
+## Configuration
 
-```bash
-mizu
-```
-
-Or enable live mode directly (default behavior now runs interactively):
-
-```bash
-mizu --live
-```
-
-**Controls:**
-*   `q`: Quit the application.
-
-## 🎨 Configuration
-
-Mizu Fetch automatically creates a configuration file at `~/.config/mizu-fetch/config.toml` on first run.
+mizu-fetch creates a configuration file at `~/.config/mizu-fetch/config.toml` on first run.
 
 You can customize colors using standard names, HEX codes, or ANSI index numbers.
 
@@ -59,13 +38,13 @@ gauge_cpu_high = "#f38ba8"
 gauge_ram = "#f9e2af"
 ```
 
-## 🛠️ Architecture
+## Built with
 
 *   **Language**: Rust
 *   **TUI Framework**: [Ratatui](https://github.com/ratatui-org/ratatui)
 *   **System Info**: `sysinfo` crate
 *   **Architecture**: TEA (The Elm Architecture) / Model-View-Update pattern.
 
-## 📝 License
+## License
 
-MIT License.
+GPL-3.0, see [LICENSE](LICENSE).
