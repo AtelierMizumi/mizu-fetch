@@ -8,7 +8,7 @@ A system fetch for your terminal with two screens, like a Nintendo DS. It stays 
 
 ## Install
 
-With Rust 1.85 or newer:
+With Rust 1.88 or newer:
 
 ```bash
 git clone https://github.com/AtelierMizumi/mizu-fetch.git
